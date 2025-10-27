@@ -4,7 +4,7 @@
 
 Installation Instruction for Jaclang Jupyter Kernel
 
-- Step 1: 
+- Step 1:
 
 ```
 pip install jackernel
