@@ -1,4 +1,5 @@
 """Transpilation functions for Jupyter Cells."""
+
 from typing import Type, TypeVar
 
 from jackernel.pyoutpass import CustomPyOutPass
